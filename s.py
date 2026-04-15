@@ -27,3 +27,5 @@ with open("books.csv", "w", newline="", encoding="utf-8") as file:
         availability = book.find("p", class_="instock availability").text.strip()
 
         writer.writerow([title, price, availability])
+
+print(books)
